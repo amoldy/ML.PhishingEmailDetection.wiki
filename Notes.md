@@ -1,12 +1,9 @@
-### 08/11/2019 - Meeting Notes
-- TBD
-***
-### 01/11/2019 - Meeting Notes
-- TBD
-***
-### 25/10/2019 - Meeting Notes
-- TBD
-***
+08/11/2019 - Meeting Notes
+-TBD
+01/11/2019 - Meeting Notes
+-TBD
+25/10/2019 - Meeting Notes
+-TBD
 
 ### 11/10/2019 - Meeting Notes
 - Miguel idea: VM servers to test model with SET 
