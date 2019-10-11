@@ -25,7 +25,7 @@ TO DO:
 
 ***
 
-### 27/09/2019 - Summary of Meeting Up To
+### 27/09/2019 - Summary of MeetingS Up To
 - Goal is to create an open source project where the code is availble for ML email phising detection. 
 - To test models based on common features from literature along with some ideas of Dr. Garzón 
 - Find database that are used in literature and determin which are good for us 
