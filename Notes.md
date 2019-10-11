@@ -1,5 +1,14 @@
 ### 11/10/2019 - Meeting Notes
-- TBD
+- Miguel idea: VM servers to test model with SET 
+- Data: 
+     - Best case scenario - 500k Ham Miller emails; 2.5M Millar Phishing emails; Social/promo (tbd)
+     - Worst case scenario - 500k Ham Miller emails; 30k Millar Phishing emails; Social/promo (tbd)
+     - try and keep the ratio to 87 ham/13 phishing
+TO DO: 
+- clean the emails and create a basic framework .csv to showcase the email structure and info
+- check out NLP lib
+- parse the Eron dataset
+
 ***
 
 ### 04/10/2019 - Meeting Notes
