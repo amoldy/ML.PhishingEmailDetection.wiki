@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/amoldy/ML.PhishingEmailDetection/wiki)
 
-**Team**
+**TEAM**
 
 * Notes
 * The Dump
