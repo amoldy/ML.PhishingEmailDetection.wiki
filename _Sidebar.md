@@ -4,5 +4,5 @@
 
 **TEAM**
 
-* Notes(https://github.com/amoldy/ML.PhishingEmailDetection/wiki/Notes)
+* [Notes](https://github.com/amoldy/ML.PhishingEmailDetection/wiki/Notes)
 * The Dump
