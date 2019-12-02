@@ -1,5 +1,25 @@
-08/11/2019 - Meeting Notes
--TBD
+### 29/11/2019 - Meeting Notes (Canceled - to see 2nd)
+
+### 22/11/2019 - Meeting Notes
+- To do: output a cvs with the calculated feature that the model does and two extra columns a confidence score and then 0 or 1 weather malicious or not 
+- Then Jupiter notebook: look into it
+- Write up on wiki 
+
+### 15/11/2019 - Meeting Notes (Canceled - seen 13th)
+- update from last week: the count checks out in the training data and features seem ok 
+- new emails from cyber security project Bell to test: potentially
+- Save model as pickle or JSON 
+- testing on the server? 
+
+### 08/11/2019 - Meeting Notes
+- Update on the model 
+- issues with 100% accuracy? To recheck the proportions for ham/spam
+- More generic features
+- Number of verb actions 
+- api body of text and 
+- 70/30 
+- Try to find count, of Benin to malicious 87/13 to keep in training test: random
+
 ### 01/11/2019 - Meeting Notes
 - look up machine learning for penetration testing by Chiheb Chebbi
     * Checkout NLP section 
